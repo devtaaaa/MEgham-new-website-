@@ -235,7 +235,7 @@ export const MenuSection: React.FC<MenuSectionProps> = ({ onOpenReservation }) =
             href="/menu"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-deep-espresso hover:bg-chocolate text-cream font-serif font-bold text-sm tracking-wider uppercase shadow-luxury hover:shadow-gold-glow transition-all"
           >
-            <span>Explore All 100+ Menu Items & Full Coffee Bar Page</span>
+            <span>Explore All 166 Dishes & Full Coffee Bar Page</span>
             <ArrowRight className="w-4 h-4 text-gold" />
           </a>
         </div>

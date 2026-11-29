@@ -208,7 +208,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({ onOpenReservation }) => {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={`Search through ${activeMenuType === 'restaurant' ? 'all 100+ dishes, curries, pastas, dosas...' : 'cold brews, lattes, matcha, shakes...'}`}
+                placeholder={`Search through ${activeMenuType === 'restaurant' ? 'all 166 dishes, curries, pastas, dosas...' : 'cold brews, lattes, matcha, shakes...'}`}
                 className="w-full pl-11 pr-10 py-3 rounded-full bg-creamy-white border border-gold/40 text-sm text-espresso placeholder-chocolate/50 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold shadow-sm"
               />
               {searchQuery && (
