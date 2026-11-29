@@ -14,10 +14,13 @@ import { GalleryPage } from './pages/GalleryPage';
 import { InstagramPage } from './pages/InstagramPage';
 import { ContactPage } from './pages/ContactPage';
 
-// Modals
+// Modals & Ordering Flow
 import { ReservationModal } from './components/Modals/ReservationModal';
 import { CakeEnquiryModal } from './components/Modals/CakeEnquiryModal';
 import { CelebrationEnquiryModal } from './components/Modals/CelebrationEnquiryModal';
+import { CartProvider } from './context/CartContext';
+import { FloatingOrderCTA } from './components/FloatingOrderCTA';
+import { OrderReviewDrawer } from './components/OrderReviewDrawer';
 
 export const App: React.FC = () => {
   const [isReservationOpen, setIsReservationOpen] = useState(false);
@@ -37,8 +40,9 @@ export const App: React.FC = () => {
   };
 
   return (
-    <BrowserRouter>
-      <ScrollToTop />
+    <CartProvider>
+      <BrowserRouter>
+        <ScrollToTop />
       <div className="min-h-screen bg-cream text-espresso flex flex-col font-sans selection:bg-gold selection:text-cream">
         
         {/* Navigation Bar */}
@@ -174,8 +178,13 @@ export const App: React.FC = () => {
           onClose={() => setIsCelebrationModalOpen(false)}
           selectedOccasion={selectedOccasion}
         />
+
+        {/* Persistent Floating Order CTA & Order Review Drawer */}
+        <FloatingOrderCTA />
+        <OrderReviewDrawer />
       </div>
-    </BrowserRouter>
+      </BrowserRouter>
+    </CartProvider>
   );
 };
 

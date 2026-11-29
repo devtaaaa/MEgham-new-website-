@@ -12,31 +12,30 @@
 import { restaurantMenuItems } from './restaurantMenuData';
 import { coffeeBarItems } from './coffeeBarData';
 
-export interface MenuItem {
+export interface ModifierOption {
   id: string;
   name: string;
+  price: number;
+}
+
+export interface MenuItem {
+  id: string;
+  menuType: 'main' | 'coffee-bar';
+  sectionHeading: string;
   category: string;
   categoryLabel: string;
-  subCategory?: string;
+  name: string;
   price: number;
   priceFormatted: string;
-  description: string;
-  dietary: 'veg' | 'jain-available' | 'chef-special';
-  badge?: string;
+  description?: string;
+  sourceVariantNote?: string;
+  variants?: string[];
+  allowAddOnFlavours?: boolean;
+  allowAlternativeMilk?: boolean;
   image?: string;
 }
 
-export interface CoffeeItem {
-  id: string;
-  name: string;
-  category: string;
-  categoryLabel: string;
-  price: number;
-  priceFormatted: string;
-  description: string;
-  badge?: string;
-  image?: string;
-}
+export type CoffeeItem = MenuItem;
 
 export interface BakeryItem {
   id: string;
@@ -102,6 +101,8 @@ export const siteData = {
     altPhone: '+919411150844',
     altPhoneFormatted: '+91 94111 50844',
     whatsappNumber: '919762062350',
+    // Pre-configured WhatsApp number from siteData; owner must verify before publishing:
+    orderWhatsappNumber: '919762062350',
     instagramHandle: 'meghamrestaurant',
     instagramUrl: 'https://www.instagram.com/meghamrestaurant/',
     hours: '11:00 AM – 11:00 PM (Every Day)',
@@ -109,6 +110,13 @@ export const siteData = {
       'Perched above the sacred city of Haridwar, Megham unites an elevated rooftop culinary journey, an exquisite artisan bakery studio, and a dream celebration venue under open skies.',
     aboutLong:
       'At Megham, dining is not merely a meal—it is a celebration of flavours, handcrafted patisserie, and joyous moments. Whether gathering for a sunset dinner with friends, planning a breathtaking birthday or anniversary under fairy lights, or ordering a custom celebration cake, Megham crafts memories to cherish.',
+  },
+
+  menuNotes: {
+    currencyNote: 'Prices are in Indian Rupees (₹).',
+    mainMenuNote: 'Taxes extra as applicable. Water bottle on MRP.',
+    coffeeBarSubtitle: 'MEGHAM COFFEE BAR — DRINKS MENU (APRIL 2026)',
+    prePublishNotice: 'Please confirm prices, spellings, descriptions, modifier options and current availability with Megham before publishing.',
   },
 
   navigation: [
@@ -122,10 +130,10 @@ export const siteData = {
     { label: 'Contact', href: '#contact' },
   ],
 
-  // Verified & Curated Authentic Menu from Megham's Official Catalog
+  // Main Restaurant Menu — exact transcription under supplied section headings
   menu: restaurantMenuItems,
 
-  // Megham Coffee Bar & Artisanal Brews
+  // Megham Coffee Bar — Drinks Menu (April 2026)
   coffeeBar: coffeeBarItems,
 
 

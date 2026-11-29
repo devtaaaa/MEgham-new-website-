@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Calendar, Instagram, Sparkles, ChevronRight } from 'lucide-react';
+import { Menu, X, Phone, Calendar, Instagram, Sparkles, ChevronRight, ShoppingBag } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { siteData } from '../content/siteData';
+import { useCart } from '../context/CartContext';
 
 interface NavbarProps {
   onOpenReservation: () => void;
@@ -13,6 +14,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation, onOpenCelebra
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const { totalItemsCount, openOrderReview } = useCart();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -75,6 +77,25 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation, onOpenCelebra
 
           {/* 3. Right: Action Buttons (Curved Pills & Vertical Alignment) */}
           <div className="flex items-center gap-2 sm:gap-2.5 xl:gap-3 shrink-0">
+            {/* Quiet Cart Count Button */}
+            <button
+              type="button"
+              onClick={openOrderReview}
+              aria-label={`View order cart (${totalItemsCount} items)`}
+              className="relative p-2 sm:px-3 sm:py-2 rounded-full border border-gold/40 hover:border-gold bg-white/5 hover:bg-gold/15 text-cream hover:text-gold transition-all duration-300 flex items-center gap-1.5"
+            >
+              <ShoppingBag className="w-4 h-4 text-gold" />
+              <span
+                className={`min-w-[18px] h-[18px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center transition-colors ${
+                  totalItemsCount > 0
+                    ? 'bg-gold text-deep-espresso'
+                    : 'bg-white/15 text-warm-beige/80'
+                }`}
+              >
+                {totalItemsCount}
+              </span>
+            </button>
+
             {/* Plan Celebration Outline Pill */}
             <button
               onClick={onOpenCelebration}
