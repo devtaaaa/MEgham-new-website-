@@ -64,7 +64,8 @@ export const CakeEnquiryModal: React.FC<CakeEnquiryModalProps> = ({
           <BrandLogo variant="dark" size="sm" align="center" showTagline={false} className="mb-3" />
           <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-caramel font-semibold px-3 py-1 bg-beige/50 rounded-full mb-2">
             <Cake className="w-3.5 h-3.5 text-gold" />
-            Megham Patisserie Studio
+            <BrandLogo variant="dark" inline />
+            <span>Patisserie Studio</span>
           </span>
           <h3 className="font-serif text-2xl sm:text-3xl font-bold text-espresso">
             Order Your Custom Cake

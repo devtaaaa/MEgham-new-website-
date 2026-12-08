@@ -39,7 +39,7 @@ export const GalleryPage: React.FC = () => {
               More Moments From The Rooftop
             </h3>
             <p className="text-xs sm:text-sm text-chocolate/80 font-light">
-              Captured against Megham's dark marble tables, ambient candlelight, and open Haridwar sky.
+              Captured against <BrandLogo variant="dark" inline />&apos;s dark marble tables, ambient candlelight, and open Haridwar sky.
             </p>
           </div>
 

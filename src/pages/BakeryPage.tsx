@@ -37,7 +37,7 @@ export const BakeryPage: React.FC<BakeryPageProps> = ({ onOpenCakeModal }) => {
         subtitle="Where Belgian cocoa, velvety mascarpone, and edible artistry create unforgettable centerpieces for your sweetest milestones."
         breadcrumbs={[
           { label: 'Home', href: '/' },
-          { label: 'Megham Bakery' },
+          { label: 'Bakery' },
         ]}
       />
 

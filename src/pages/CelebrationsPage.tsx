@@ -3,6 +3,7 @@ import { PageHeader } from '../components/PageHeader';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
 import { Sparkles, PartyPopper, Heart, Calendar, CheckCircle2, Phone, MessageCircle } from 'lucide-react';
 import { siteData, CelebrationType } from '../content/siteData';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface CelebrationsPageProps {
   onOpenCelebrationModal: (occasion?: string) => void;
@@ -69,9 +70,10 @@ export const CelebrationsPage: React.FC<CelebrationsPageProps> = ({
               <div className="pt-4 flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={() => onOpenCelebrationModal(selectedCelebration.title)}
-                  className="px-8 py-4 bg-muted-golden hover:bg-soft-caramel text-deep-espresso font-bold text-xs uppercase tracking-wider rounded-full shadow-lg hover:shadow-gold-glow transition-all"
+                  className="px-8 py-4 bg-muted-golden hover:bg-soft-caramel text-deep-espresso font-bold text-xs uppercase tracking-wider rounded-full shadow-lg hover:shadow-gold-glow transition-all inline-flex items-center justify-center gap-1.5"
                 >
-                  Make Your Celebration Special at Megham
+                  <span>Make Your Celebration Special at</span>
+                  <BrandLogo variant="dark" inline />
                 </button>
                 <a
                   href={`tel:${siteData.brand.phone}`}
@@ -164,7 +166,7 @@ export const CelebrationsPage: React.FC<CelebrationsPageProps> = ({
               Decor, Ambiance & Memories
             </h3>
             <p className="text-xs sm:text-sm text-chocolate/80 font-light">
-              Authentic celebration setups captured straight from Megham's Instagram stories.
+              Authentic celebration setups captured straight from <BrandLogo variant="dark" inline />&apos;s Instagram stories.
             </p>
           </div>
 

@@ -49,16 +49,23 @@ export const Footer: React.FC = () => {
                 <Link to="/menu" className="hover:text-gold transition">Our Rooftop Menu</Link>
               </li>
               <li>
-                <Link to="/bakery" className="hover:text-gold transition">Megham Bakery & Cakes</Link>
+                <Link to="/bakery" className="hover:text-gold transition inline-flex items-center gap-1">
+                  <BrandLogo variant="light" inline />
+                  <span>Bakery &amp; Cakes</span>
+                </Link>
               </li>
               <li>
-                <Link to="/celebrations" className="hover:text-gold transition">Celebrations & Packages</Link>
+                <Link to="/celebrations" className="hover:text-gold transition">Celebrations &amp; Packages</Link>
               </li>
               <li>
                 <Link to="/gallery" className="hover:text-gold transition">Editorial Gallery</Link>
               </li>
               <li>
-                <Link to="/instagram" className="hover:text-gold transition">The Megham Moments</Link>
+                <Link to="/instagram" className="hover:text-gold transition inline-flex items-center gap-1">
+                  <span>The</span>
+                  <BrandLogo variant="light" inline />
+                  <span>Moments</span>
+                </Link>
               </li>
               <li>
                 <Link to="/contact" className="hover:text-gold transition">Location & Contact</Link>

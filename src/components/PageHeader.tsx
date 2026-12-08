@@ -42,7 +42,7 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
 
         {/* Bright Logo on Dark Header Background */}
         <div className="mb-3 flex justify-center">
-          <BrandLogo variant="light" size="md" align="center" showTagline={false} />
+          <BrandLogo variant="light" size="lg" align="center" showTagline={false} />
         </div>
 
         {/* Badge */}

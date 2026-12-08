@@ -40,10 +40,10 @@ export const StoryPage: React.FC<StoryPageProps> = ({
             </h2>
             <div className="w-16 h-0.5 bg-gold" />
             <p className="text-sm sm:text-base text-chocolate/85 font-light leading-relaxed">
-              Situated near Arya Nagar Chowk (Uncha Pull) in Jwalapur, Haridwar, Megham was conceived with a clear vision: to establish a world-class culinary sanctuary that seamlessly merges three distinctive passions under one roof.
+              Situated near Arya Nagar Chowk (Uncha Pull) in Jwalapur, Haridwar, <BrandLogo variant="dark" inline /> was conceived with a clear vision: to establish a world-class culinary sanctuary that seamlessly merges three distinctive passions under one roof.
             </p>
             <p className="text-sm sm:text-base text-chocolate/85 font-light leading-relaxed">
-              We asked ourselves: why should one have to choose between a gourmet restaurant, a high-end patisserie, and a vibrant celebration destination? Megham brings all three together with uncompromising quality, pure vegetarian purity, and genuine warmth.
+              We asked ourselves: why should one have to choose between a gourmet restaurant, a high-end patisserie, and a vibrant celebration destination? <BrandLogo variant="dark" inline /> brings all three together with uncompromising quality, pure vegetarian purity, and genuine warmth.
             </p>
 
             <div className="grid grid-cols-2 gap-4 pt-4 border-t border-beige">

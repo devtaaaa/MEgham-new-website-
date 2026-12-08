@@ -59,8 +59,9 @@ export const ReservationModal: React.FC<ReservationModalProps> = ({ isOpen, onCl
             <Sparkles className="w-3.5 h-3.5 text-gold" />
             Reserve Your Experience
           </span>
-          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-espresso">
-            Book a Table at Megham
+          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-espresso inline-flex items-center justify-center gap-2 flex-wrap">
+            <span>Book a Table at</span>
+            <BrandLogo variant="dark" inline />
           </h3>
           <p className="text-xs sm:text-sm text-chocolate/80 mt-1">
             Enjoy rooftop breezes, exquisite dining, and personalised hospitality.

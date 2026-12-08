@@ -30,7 +30,7 @@ export const MenuSection: React.FC<MenuSectionProps> = () => {
     { id: 'all', label: 'All Drinks' },
     { id: 'espresso-brews', label: 'Classic Brews & Manual Coffee' },
     { id: 'cold-brews-coffees', label: 'Cold Brew’s & Cold Coffee’s' },
-    { id: 'speciality-matcha', label: 'Megham Speciality & Matcha' },
+    { id: 'speciality-matcha', label: 'Speciality & Matcha' },
     { id: 'teas', label: 'Hot & Iced Tea' },
     { id: 'mocktails', label: 'Mocktails' },
     { id: 'shakes-smoothies', label: 'Shakes & Smoothie’s' },

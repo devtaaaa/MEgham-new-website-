@@ -65,8 +65,9 @@ export const CelebrationEnquiryModal: React.FC<CelebrationEnquiryModalProps> = (
             <PartyPopper className="w-3.5 h-3.5 text-gold" />
             Make Your Celebration Special
           </span>
-          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-espresso">
-            Plan Your Event at Megham
+          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-espresso inline-flex items-center justify-center gap-2 flex-wrap">
+            <span>Plan Your Event at</span>
+            <BrandLogo variant="dark" inline />
           </h3>
           <p className="text-xs sm:text-sm text-chocolate/80 mt-1">
             Bespoke rooftop decor, multi-course feasts, custom cakes, and attentive service.

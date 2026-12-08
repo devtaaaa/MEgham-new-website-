@@ -38,7 +38,7 @@ export const MenuPage: React.FC<MenuPageProps> = () => {
     { id: 'all', label: 'All Drinks (11)' },
     { id: 'espresso-brews', label: 'Classic Brews & Manual Coffee' },
     { id: 'cold-brews-coffees', label: 'Cold Brew’s & Cold Coffee’s' },
-    { id: 'speciality-matcha', label: 'Megham Speciality & Matcha' },
+    { id: 'speciality-matcha', label: 'Speciality & Matcha' },
     { id: 'teas', label: 'Hot & Iced Tea' },
     { id: 'mocktails', label: 'Mocktails' },
     { id: 'shakes-smoothies', label: 'Shakes & Smoothie’s' },
@@ -147,7 +147,7 @@ export const MenuPage: React.FC<MenuPageProps> = () => {
               </h2>
             </div>
             <p className="text-xs text-chocolate/70">
-              Photo placeholders reserved for official dish photography supplied by Megham.
+              Photo placeholders reserved for official dish photography supplied by <BrandLogo variant="dark" inline />.
             </p>
           </div>
 
@@ -383,10 +383,15 @@ export const MenuPage: React.FC<MenuPageProps> = () => {
                   >
                     <div className="flex items-center justify-between border-b-2 border-gold/40 pb-2.5">
                       <div>
-                        <span className="text-[10px] uppercase tracking-widest font-semibold text-caramel block">
-                          {section.menuType === 'main'
-                            ? 'Main Menu'
-                            : 'Megham Coffee Bar (April 2026)'}
+                        <span className="text-[10px] uppercase tracking-widest font-semibold text-caramel inline-flex items-center gap-1">
+                          {section.menuType === 'main' ? (
+                            'Main Menu'
+                          ) : (
+                            <>
+                              <BrandLogo variant="dark" inline />
+                              <span>Coffee Bar (April 2026)</span>
+                            </>
+                          )}
                         </span>
                         <h3 className="font-serif text-xl sm:text-2xl font-bold text-espresso tracking-wide">
                           {section.heading}
