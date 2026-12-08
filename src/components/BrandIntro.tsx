@@ -1,5 +1,6 @@
 import React from 'react';
-import { Utensils, Cake, Sparkles, HeartHandshake, Sunset, GlassWater } from 'lucide-react';
+import { Utensils, Cake, Sparkles } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 
 export const BrandIntro: React.FC = () => {
   const pillars = [
@@ -95,10 +96,13 @@ export const BrandIntro: React.FC = () => {
           <p className="font-serif text-lg sm:text-2xl text-espresso italic max-w-2xl mx-auto leading-relaxed">
             Every dish we prepare, every tier of cake we frost, and every candle we light on our rooftop is dedicated to one purpose: making your moments memorable.
           </p>
-          <div className="mt-4 flex items-center justify-center gap-2 text-xs uppercase tracking-widest text-caramel font-medium">
-            <span>The Culinary & Patisserie Team</span>
-            <span>•</span>
-            <span>Megham Haridwar</span>
+          <div className="mt-5 flex flex-col items-center gap-3">
+            <BrandLogo variant="dark" size="md" align="center" showTagline={false} />
+            <div className="flex items-center justify-center gap-2 text-xs uppercase tracking-widest text-caramel font-medium">
+              <span>The Culinary &amp; Patisserie Team</span>
+              <span>•</span>
+              <span>Haridwar</span>
+            </div>
           </div>
         </div>
 

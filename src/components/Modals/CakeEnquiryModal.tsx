@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Cake, Sparkles, MessageCircle, Heart } from 'lucide-react';
 import { siteData } from '../../content/siteData';
+import { BrandLogo } from '../BrandLogo';
 
 interface CakeEnquiryModalProps {
   isOpen: boolean;
@@ -60,6 +61,7 @@ export const CakeEnquiryModal: React.FC<CakeEnquiryModalProps> = ({
         </button>
 
         <div className="text-center mb-6">
+          <BrandLogo variant="dark" size="sm" align="center" showTagline={false} className="mb-3" />
           <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-caramel font-semibold px-3 py-1 bg-beige/50 rounded-full mb-2">
             <Cake className="w-3.5 h-3.5 text-gold" />
             Megham Patisserie Studio

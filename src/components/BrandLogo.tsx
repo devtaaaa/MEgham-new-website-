@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 
 interface BrandLogoProps {
   variant?: 'light' | 'dark' | 'auto';
   size?: 'sm' | 'md' | 'lg' | 'xl';
+  align?: 'start' | 'center';
   className?: string;
   showTagline?: boolean;
 }
@@ -10,10 +11,27 @@ interface BrandLogoProps {
 export const BrandLogo: React.FC<BrandLogoProps> = ({
   variant = 'light',
   size = 'md',
+  align = 'start',
   className = '',
   showTagline = true,
 }) => {
-  const isLight = variant === 'light';
+  const isLight = variant !== 'dark';
+  const logoSrc = isLight
+    ? '/images/brand/logo-light.png'
+    : '/images/brand/logo-dark.png';
+
+  const [imageError, setImageError] = useState(false);
+
+  useEffect(() => {
+    setImageError(false);
+  }, [logoSrc]);
+
+  const imgSizes = {
+    sm: 'h-6 sm:h-7',
+    md: 'h-7 sm:h-9',
+    lg: 'h-11 sm:h-14',
+    xl: 'h-14 sm:h-16',
+  };
 
   const titleSizes = {
     sm: 'text-lg sm:text-xl',
@@ -29,25 +47,37 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     xl: 'text-[11px] sm:text-xs',
   };
 
+  const alignClass = align === 'center' ? 'items-center text-center' : 'items-start text-left';
+
   return (
-    <div className={`inline-flex flex-col items-start leading-none select-none ${className}`}>
-      <div className="flex items-center gap-1.5">
-        <span
-          className={`font-serif font-bold ${titleSizes[size]} tracking-[0.2em] uppercase transition-colors ${
-            isLight ? 'text-cream group-hover:text-gold' : 'text-espresso group-hover:text-caramel'
-          }`}
-        >
-          MEGHAM
-        </span>
-        <span className="w-1.5 h-1.5 rounded-full bg-gold shadow-gold-glow animate-pulse" />
-      </div>
+    <div className={`inline-flex flex-col ${alignClass} leading-none select-none ${className}`}>
+      {!imageError ? (
+        <img
+          src={logoSrc}
+          alt="Megham — The Rooftop Restaurant & Café"
+          className={`${imgSizes[size]} w-auto object-contain select-none transition-opacity duration-300`}
+          onError={() => setImageError(true)}
+        />
+      ) : (
+        <div className="flex items-center gap-1.5">
+          <span
+            className={`font-serif font-bold ${titleSizes[size]} tracking-[0.2em] uppercase transition-colors ${
+              isLight ? 'text-cream group-hover:text-gold' : 'text-espresso group-hover:text-caramel'
+            }`}
+          >
+            MEGHAM
+          </span>
+          <span className="w-1.5 h-1.5 rounded-full bg-gold shadow-gold-glow animate-pulse" />
+        </div>
+      )}
+
       {showTagline && (
         <span
           className={`font-sans uppercase font-medium mt-1 ${tagSizes[size]} tracking-[0.22em] transition-colors whitespace-nowrap ${
-            isLight ? 'text-warm-beige/80' : 'text-chocolate/80'
+            isLight ? 'text-warm-beige/85' : 'text-chocolate/80'
           }`}
         >
-          The Rooftop Restaurant & Café
+          The Rooftop Restaurant &amp; Café
         </span>
       )}
     </div>

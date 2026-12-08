@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin, Phone, MessageCircle, Clock, Instagram, Compass, Calendar, Cake, PartyPopper } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 interface ContactSectionProps {
   onOpenReservation: () => void;
@@ -94,9 +95,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           
           {/* Left: Verified Contact Information Card */}
           <div className="lg:col-span-5 bg-creamy-white border border-gold/40 rounded-editorial-lg p-8 shadow-card space-y-6">
-            <h3 className="font-serif text-2xl font-bold text-espresso">
-              Location & Details
-            </h3>
+            <div className="space-y-2 border-b border-beige pb-4">
+              <BrandLogo variant="dark" size="sm" align="start" showTagline={false} />
+              <h3 className="font-serif text-2xl font-bold text-espresso">
+                Location & Details
+              </h3>
+            </div>
 
             <div className="space-y-5 text-sm text-chocolate/90 font-light">
               <div className="flex items-start gap-3.5">
