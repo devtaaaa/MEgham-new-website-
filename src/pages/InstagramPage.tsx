@@ -4,6 +4,7 @@ import { InstagramSection } from '../components/InstagramSection';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
 import { Instagram, Sparkles, Heart, MessageCircle, ExternalLink, Hash } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from '../components/BrandLogo';
 
 export const InstagramPage: React.FC = () => {
   const hashtags = [
@@ -22,7 +23,11 @@ export const InstagramPage: React.FC = () => {
       {/* Page Header */}
       <PageHeader
         badge="Official Social Chronicle"
-        title="The Megham Moments on Instagram"
+        title={
+          <>
+            The <BrandLogo variant="light" inline /> Moments on Instagram
+          </>
+        }
         subtitle="Extracting authentic stories, 9:16 vertical video reels, and celebrations directly from our community on Instagram."
         breadcrumbs={[
           { label: 'Home', href: '/' },

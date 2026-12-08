@@ -1,6 +1,7 @@
 import React from 'react';
 import { Star, Quote, CheckCircle2, ExternalLink } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 export const TestimonialsSection: React.FC = () => {
   return (
@@ -17,7 +18,7 @@ export const TestimonialsSection: React.FC = () => {
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">
-            Genuine testimonials from patrons who have celebrated birthdays, anniversaries, and dinners at Megham.
+            Genuine testimonials from patrons who have celebrated birthdays, anniversaries, and dinners at <BrandLogo variant="dark" inline />.
           </p>
         </div>
 
@@ -66,7 +67,7 @@ export const TestimonialsSection: React.FC = () => {
 
         {/* Review Footnote */}
         <div className="mt-12 text-center text-xs text-chocolate/70">
-          <span>Visited Megham recently? We would love to hear your story. </span>
+          <span>Visited <BrandLogo variant="dark" inline /> recently? We would love to hear your story. </span>
           <a
             href={siteData.brand.mapUrl}
             target="_blank"

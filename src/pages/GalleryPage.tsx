@@ -3,6 +3,7 @@ import { PageHeader } from '../components/PageHeader';
 import { MagazineGallery } from '../components/MagazineGallery';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
 import { Sparkles, Camera } from 'lucide-react';
+import { BrandLogo } from '../components/BrandLogo';
 
 export const GalleryPage: React.FC = () => {
   return (
@@ -10,7 +11,11 @@ export const GalleryPage: React.FC = () => {
       {/* Page Header */}
       <PageHeader
         badge="Editorial Photography"
-        title="The Megham Visual Gallery"
+        title={
+          <>
+            The <BrandLogo variant="light" inline /> Visual Gallery
+          </>
+        }
         subtitle="An editorial food and hospitality showcase composed of authentic stories, celebration setups, and culinary creations."
         breadcrumbs={[
           { label: 'Home', href: '/' },

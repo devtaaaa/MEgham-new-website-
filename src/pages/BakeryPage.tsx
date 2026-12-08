@@ -3,6 +3,7 @@ import { PageHeader } from '../components/PageHeader';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
 import { Cake, Sparkles, MessageCircle, Heart, ChefHat, Gift, CheckCircle2 } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface BakeryPageProps {
   onOpenCakeModal: (cakeTitle?: string) => void;
@@ -28,7 +29,11 @@ export const BakeryPage: React.FC<BakeryPageProps> = ({ onOpenCakeModal }) => {
       {/* Page Header */}
       <PageHeader
         badge="In-House Patisserie Studio"
-        title="Megham Artisan Bakery & Cake Atelier"
+        title={
+          <>
+            <BrandLogo variant="light" inline /> Artisan Bakery &amp; Cake Atelier
+          </>
+        }
         subtitle="Where Belgian cocoa, velvety mascarpone, and edible artistry create unforgettable centerpieces for your sweetest milestones."
         breadcrumbs={[
           { label: 'Home', href: '/' },

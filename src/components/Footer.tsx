@@ -126,11 +126,17 @@ export const Footer: React.FC = () => {
 
         {/* Footer Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-chocolate-brown/80 flex flex-col sm:flex-row items-center justify-between text-xs text-warm-beige/60 gap-4">
-          <p>© {new Date().getFullYear()} Megham Restaurant & Bakery. All Rights Reserved.</p>
+          <p className="flex items-center gap-1 flex-wrap justify-center">
+            <span>© {new Date().getFullYear()}</span>
+            <BrandLogo variant="light" inline />
+            <span>Restaurant &amp; Bakery. All Rights Reserved.</span>
+          </p>
           <p className="flex items-center gap-1">
             <span>Crafted with</span>
             <Heart className="w-3.5 h-3.5 text-gold fill-gold" />
-            <span>for Megham, Haridwar</span>
+            <span>for</span>
+            <BrandLogo variant="light" inline />
+            <span>, Haridwar</span>
           </p>
         </div>
 

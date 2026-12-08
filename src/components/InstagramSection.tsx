@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Instagram, Play, Heart, MessageCircle, Share2, Sparkles, ExternalLink, Bookmark } from 'lucide-react';
 import { siteData, InstagramMediaItem } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 export const InstagramSection: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -33,7 +34,7 @@ export const InstagramSection: React.FC = () => {
             <span>Live Social Stream</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-cream">
-            The Megham Moments
+            The <BrandLogo variant="light" inline /> Moments
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-warm-beige/85 leading-relaxed font-light">
@@ -194,7 +195,7 @@ export const InstagramSection: React.FC = () => {
             </div>
             <div>
               <h3 className="font-serif text-2xl sm:text-3xl font-bold text-cream">
-                Join 1,500+ Megham Patrons on Instagram
+                Join 1,500+ <BrandLogo variant="light" inline /> Patrons on Instagram
               </h3>
               <p className="text-xs sm:text-sm text-warm-beige/80 mt-1 font-light">
                 Catch daily behind-the-scenes stories, cake decoration reels, new menu specials, and customer celebrations.

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sparkles, Calendar, Cake, ArrowDown, MapPin, Instagram, Star, Award, Heart } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 interface HeroProps {
   onOpenReservation: () => void;
@@ -36,6 +37,11 @@ export const Hero: React.FC<HeroProps> = ({
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-chocolate/40 border border-gold/30 text-beige text-xs uppercase tracking-widest backdrop-blur-sm">
               <Sparkles className="w-3.5 h-3.5 text-gold animate-pulse" />
               <span>Haridwar's Premier Rooftop Destination</span>
+            </div>
+
+            {/* Prominent Hero Header Brand Wordmark */}
+            <div className="flex justify-center lg:justify-start">
+              <BrandLogo variant="light" size="xl" showTagline={true} />
             </div>
 
             {/* Main Editorial Headline */}
@@ -214,8 +220,10 @@ export const Hero: React.FC<HeroProps> = ({
                 <div className="space-y-2 pt-1 text-xs">
                   <div className="flex items-center gap-2 text-warm-beige/90">
                     <span className="font-semibold text-cream">meghamrestaurant</span>
-                    <span className="text-warm-beige/80 truncate">
-                      Evenings at Megham are pure poetry ✨
+                    <span className="text-warm-beige/80 truncate flex items-center gap-1">
+                      <span>Evenings at</span>
+                      <BrandLogo variant="light" inline />
+                      <span>are pure poetry ✨</span>
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-[11px] text-warm-beige/60">

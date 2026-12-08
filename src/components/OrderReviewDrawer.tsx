@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { X, Minus, Plus, Trash2, MessageCircle, ShoppingBag, AlertCircle } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 export const OrderReviewDrawer: React.FC = () => {
   const {
@@ -112,8 +113,12 @@ export const OrderReviewDrawer: React.FC = () => {
               <h2 id="order-review-title" className="font-serif text-lg sm:text-xl font-bold">
                 Review Your Order
               </h2>
-              <p className="text-[11px] text-warm-beige/80">
-                {totalItemsCount} {totalItemsCount === 1 ? 'item' : 'items'} selected • Megham Menu Quotation
+              <p className="text-[11px] text-warm-beige/80 flex items-center gap-1">
+                <span>
+                  {totalItemsCount} {totalItemsCount === 1 ? 'item' : 'items'} selected •
+                </span>
+                <BrandLogo variant="light" inline />
+                <span>Menu Quotation</span>
               </p>
             </div>
           </div>
@@ -313,7 +318,7 @@ export const OrderReviewDrawer: React.FC = () => {
                 <div>
                   <p className="font-semibold">WhatsApp opened with your order quotation.</p>
                   <p className="mt-0.5 font-light">
-                    Please send the pre-filled message in WhatsApp. Your order is not confirmed until Megham replies to confirm prices and availability.
+                    Please send the pre-filled message in WhatsApp. Your order is not confirmed until <BrandLogo variant="dark" inline /> replies to confirm prices and availability.
                   </p>
                 </div>
               </div>
@@ -321,7 +326,7 @@ export const OrderReviewDrawer: React.FC = () => {
               <p className="text-[11px] text-chocolate/80 flex items-start gap-1.5 leading-snug">
                 <AlertCircle className="w-3.5 h-3.5 text-caramel shrink-0 mt-0.5" />
                 <span>
-                  Clicking below prepares your WhatsApp quotation. Sending it does not automatically confirm the order — Megham will confirm pricing and availability.
+                  Clicking below prepares your WhatsApp quotation. Sending it does not automatically confirm the order — <BrandLogo variant="dark" inline /> will confirm pricing and availability.
                 </span>
               </p>
             )}

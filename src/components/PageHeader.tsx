@@ -1,10 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Sparkles, ChevronRight } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 
 interface PageHeaderProps {
   badge: string;
-  title: string;
+  title: React.ReactNode;
   subtitle: string;
   breadcrumbs: { label: string; href?: string }[];
 }
@@ -38,6 +39,11 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
             </React.Fragment>
           ))}
         </nav>
+
+        {/* Bright Logo on Dark Header Background */}
+        <div className="mb-3 flex justify-center">
+          <BrandLogo variant="light" size="md" align="center" showTagline={false} />
+        </div>
 
         {/* Badge */}
         <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-chocolate/50 border border-gold/30 text-gold text-xs uppercase tracking-widest mb-4">

@@ -27,7 +27,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             Visit & Connect
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-espresso">
-            We Welcome You To Megham
+            We Welcome You To <BrandLogo variant="dark" inline />
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">
@@ -178,7 +178,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             />
             <div className="absolute bottom-4 left-4 bg-deep-espresso/90 backdrop-blur-md text-cream px-4 py-2 rounded-xl text-xs flex items-center gap-2 border border-gold/40 shadow-lg">
               <MapPin className="w-3.5 h-3.5 text-gold" />
-              <span>Megham • Uncha Pull, Arya Nagar Chowk</span>
+              <span className="inline-flex items-center gap-1">
+                <BrandLogo variant="light" inline />
+                <span>• Uncha Pull, Arya Nagar Chowk</span>
+              </span>
             </div>
           </div>
 

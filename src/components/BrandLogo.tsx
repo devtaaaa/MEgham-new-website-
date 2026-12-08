@@ -4,6 +4,7 @@ interface BrandLogoProps {
   variant?: 'light' | 'dark' | 'auto';
   size?: 'sm' | 'md' | 'lg' | 'xl';
   align?: 'start' | 'center';
+  inline?: boolean;
   className?: string;
   showTagline?: boolean;
 }
@@ -12,6 +13,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   variant = 'light',
   size = 'md',
   align = 'start',
+  inline = false,
   className = '',
   showTagline = true,
 }) => {
@@ -46,6 +48,29 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     lg: 'text-[9.5px] sm:text-[11px]',
     xl: 'text-[11px] sm:text-xs',
   };
+
+  if (inline) {
+    return (
+      <span className={`inline-flex items-center align-baseline mx-0.5 select-none ${className}`}>
+        {!imageError ? (
+          <img
+            src={logoSrc}
+            alt="Megham"
+            className="h-[1.35em] w-auto object-contain inline-block -mb-[0.18em] select-none"
+            onError={() => setImageError(true)}
+          />
+        ) : (
+          <span
+            className={`font-serif italic font-bold tracking-wide ${
+              isLight ? 'text-cream' : 'text-espresso'
+            }`}
+          >
+            Megham
+          </span>
+        )}
+      </span>
+    );
+  }
 
   const alignClass = align === 'center' ? 'items-center text-center' : 'items-start text-left';
 

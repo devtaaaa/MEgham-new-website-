@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Sparkles, PartyPopper, Heart, Users, Calendar, Award, CheckCircle2 } from 'lucide-react';
 import { siteData, CelebrationType } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 interface CelebrationsSectionProps {
   onOpenCelebrationModal: (occasion?: string) => void;
@@ -28,12 +29,12 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-cream leading-tight">
             Celebrate Under The Stars <br />
             <span className="font-italic italic font-normal gold-gradient-text">
-              At Megham Rooftop
+              At <BrandLogo variant="light" inline /> Rooftop
             </span>
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-warm-beige/85 leading-relaxed font-light">
-            From candlelit romantic gazebos and joyous birthday parties to auspicious family reunions and corporate dinners, Megham curates bespoke settings that elevate every moment.
+            From candlelit romantic gazebos and joyous birthday parties to auspicious family reunions and corporate dinners, <BrandLogo variant="light" inline /> curates bespoke settings that elevate every moment.
           </p>
         </div>
 
@@ -107,9 +108,10 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
               <div className="pt-4 flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={() => onOpenCelebrationModal(selectedCelebration.title)}
-                  className="px-8 py-3.5 bg-muted-golden hover:bg-soft-caramel text-deep-espresso font-bold text-xs uppercase tracking-wider rounded-full shadow-lg hover:shadow-gold-glow transition-all"
+                  className="px-8 py-3.5 bg-muted-golden hover:bg-soft-caramel text-deep-espresso font-bold text-xs uppercase tracking-wider rounded-full shadow-lg hover:shadow-gold-glow transition-all inline-flex items-center justify-center gap-1"
                 >
-                  Make Your Celebration Special at Megham
+                  <span>Make Your Celebration Special at</span>
+                  <BrandLogo variant="dark" inline />
                 </button>
                 <a
                   href={`tel:${siteData.brand.phone}`}
@@ -133,7 +135,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                     Bespoke Event Coordination
                   </span>
                   <h4 className="font-serif text-2xl font-bold text-cream">
-                    Tailored Packages & Thematic Decor
+                    Tailored Packages &amp; Thematic Decor
                   </h4>
                   <p className="text-xs text-warm-beige/80 font-light leading-relaxed">
                     Our team handles everything from custom balloon arches, fairy light gazebos, and live cake presentations to grand family feast spreads.
@@ -143,7 +145,10 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                 <div className="p-4 rounded-xl bg-chocolate-brown/50 border border-gold/20 text-left space-y-2 text-xs">
                   <div className="flex justify-between items-center text-warm-beige/90">
                     <span className="font-semibold text-cream">Custom Cake Pairing:</span>
-                    <span className="text-gold font-bold">Megham Bakery</span>
+                    <span className="text-gold font-bold inline-flex items-center gap-1">
+                      <BrandLogo variant="light" inline />
+                      <span>Bakery</span>
+                    </span>
                   </div>
                   <div className="flex justify-between items-center text-warm-beige/90">
                     <span className="font-semibold text-cream">Table Decoration:</span>

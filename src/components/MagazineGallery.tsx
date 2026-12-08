@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Sparkles, Instagram, ExternalLink, Heart, X, ZoomIn } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 
 interface GalleryItem {
   id: string;
@@ -182,11 +183,11 @@ export const MagazineGallery: React.FC = () => {
             Editorial Exhibition
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-espresso">
-            The Megham Experience
+            The <BrandLogo variant="dark" inline /> Experience
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">
-            Real dishes, rooftop setups, and culinary creations photographed in Megham's ambient restaurant setting.
+            Real dishes, rooftop setups, and culinary creations photographed in <BrandLogo variant="dark" inline />'s ambient restaurant setting.
           </p>
         </div>
 
@@ -344,7 +345,10 @@ export const MagazineGallery: React.FC = () => {
                   "{activeModalItem.caption}"
                 </p>
                 <div className="mt-4 pt-4 border-t border-gold/20 flex items-center justify-between text-xs text-caramel">
-                  <span>Official Instagram Post of Megham</span>
+                  <span className="inline-flex items-center gap-1">
+                    <span>Official Instagram Post of</span>
+                    <BrandLogo variant="dark" inline />
+                  </span>
                   <span className="flex items-center gap-1 text-gold font-semibold">
                     <Heart className="w-3.5 h-3.5 fill-gold" />
                     {activeModalItem.likes} Likes

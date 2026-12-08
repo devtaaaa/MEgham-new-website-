@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sunset, Moon, Sparkles, Music, Wind, ShieldCheck } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 
 export const AmbienceExperience: React.FC = () => {
   const highlights = [
@@ -33,14 +34,14 @@ export const AmbienceExperience: React.FC = () => {
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <span className="text-xs font-semibold uppercase tracking-widest text-caramel px-4 py-1.5 rounded-full bg-beige/60 border border-gold/30 inline-flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-gold" />
-            Atmosphere & Dining Experience
+            Atmosphere &amp; Dining Experience
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-espresso">
             Elevated Above The City
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">
-            Every element of Megham’s rooftop has been thoughtfully composed—from ambient illumination to open sky cabanas—to provide a peaceful retreat for food lovers and dreamers.
+            Every element of <BrandLogo variant="dark" inline />’s rooftop has been thoughtfully composed—from ambient illumination to open sky cabanas—to provide a peaceful retreat for food lovers and dreamers.
           </p>
         </div>
 
@@ -81,8 +82,9 @@ export const AmbienceExperience: React.FC = () => {
 
             <div className="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 z-10 text-cream">
               <div className="space-y-1.5 max-w-xl">
-                <span className="text-[10px] uppercase font-bold tracking-widest text-gold bg-deep-espresso/80 backdrop-blur-sm px-3 py-1 rounded-full border border-gold/40">
-                  Megham Restaurant & Rooftop
+                <span className="text-[10px] uppercase font-bold tracking-widest text-gold bg-deep-espresso/80 backdrop-blur-sm px-3 py-1 rounded-full border border-gold/40 inline-flex items-center gap-1">
+                  <BrandLogo variant="light" inline />
+                  <span>Restaurant &amp; Rooftop</span>
                 </span>
                 <h3 className="font-serif text-2xl sm:text-3xl font-bold">
                   Contemporary Elegance Under An Open Sky

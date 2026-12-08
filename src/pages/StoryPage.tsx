@@ -3,6 +3,7 @@ import { PageHeader } from '../components/PageHeader';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
 import { Sparkles, Utensils, Cake, Heart, Award, ShieldCheck, Calendar } from 'lucide-react';
 import { siteData } from '../content/siteData';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface StoryPageProps {
   onOpenReservation: () => void;
@@ -140,7 +141,7 @@ export const StoryPage: React.FC<StoryPageProps> = ({
               Our Core Pillars
             </span>
             <h3 className="font-serif text-3xl sm:text-4xl font-bold text-espresso">
-              What Defines Megham
+              What Defines <BrandLogo variant="dark" inline />
             </h3>
           </div>
 
@@ -180,8 +181,10 @@ export const StoryPage: React.FC<StoryPageProps> = ({
         {/* Section 4: CTA Box */}
         <div className="bg-gradient-to-r from-deep-espresso via-chocolate-brown to-deep-espresso text-cream rounded-editorial-lg p-10 sm:p-14 shadow-luxury flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="space-y-2 text-center md:text-left">
-            <span className="text-xs uppercase tracking-widest text-gold font-semibold">
-              Experience Megham In Person
+            <span className="text-xs uppercase tracking-widest text-gold font-semibold inline-flex items-center gap-1">
+              <span>Experience</span>
+              <BrandLogo variant="light" inline />
+              <span>In Person</span>
             </span>
             <h3 className="font-serif text-3xl sm:text-4xl font-bold text-cream">
               Join Us Tonight On The Rooftop

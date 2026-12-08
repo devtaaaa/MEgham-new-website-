@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { PageHeader } from '../components/PageHeader';
 import { MenuItemCard } from '../components/MenuItemCard';
 import { PhotoFramePlaceholder } from '../components/PhotoFramePlaceholder';
+import { BrandLogo } from '../components/BrandLogo';
 import { Utensils, Coffee, Search, Info, SlidersHorizontal } from 'lucide-react';
 import { siteData, MenuItem } from '../content/siteData';
 import {
@@ -103,7 +104,11 @@ export const MenuPage: React.FC<MenuPageProps> = () => {
     <div className="bg-cream text-espresso min-h-screen pb-24">
       <PageHeader
         badge="Official Menu Catalog"
-        title="Megham Restaurant & Coffee Bar Menu"
+        title={
+          <>
+            <BrandLogo variant="light" inline /> Restaurant &amp; Coffee Bar Menu
+          </>
+        }
         subtitle="Browse our complete Main Menu and April 2026 Coffee Bar drinks list. Select items, choose available drink options, and review your WhatsApp order quotation."
         breadcrumbs={[
           { label: 'Home', href: '/' },
@@ -241,8 +246,9 @@ export const MenuPage: React.FC<MenuPageProps> = () => {
           {(activeScope === 'coffee-bar' || activeScope === 'all') && (
             <div className="bg-deep-espresso text-cream rounded-2xl p-4 sm:p-5 border border-gold/40 shadow-sm space-y-2">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <span className="text-xs font-bold uppercase tracking-widest text-gold">
-                  {siteData.menuNotes.coffeeBarSubtitle}
+                <span className="text-xs font-bold uppercase tracking-widest text-gold inline-flex items-center gap-1.5 flex-wrap">
+                  <BrandLogo variant="light" inline />
+                  <span>COFFEE BAR — DRINKS MENU (APRIL 2026)</span>
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-[11px] text-warm-beige/85">
                   <SlidersHorizontal className="w-3.5 h-3.5 text-gold" />

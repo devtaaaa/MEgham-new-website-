@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Cake, Sparkles, MessageCircle, Heart, Gift, Award, ChefHat } from 'lucide-react';
 import { siteData, BakeryItem } from '../content/siteData';
+import { BrandLogo } from './BrandLogo';
 
 interface BakerySectionProps {
   onOpenCakeModal: (cakeTitle?: string) => void;
@@ -36,7 +37,7 @@ export const BakerySection: React.FC<BakerySectionProps> = ({ onOpenCakeModal })
             Artisan Patisserie Studio
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-espresso leading-tight">
-            Megham Bakery & Cake Studio
+            <BrandLogo variant="dark" inline /> Bakery &amp; Cake Studio
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">

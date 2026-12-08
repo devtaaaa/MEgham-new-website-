@@ -40,18 +40,20 @@ export const BrandIntro: React.FC = () => {
         
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <span className="text-xs font-semibold uppercase tracking-widest text-caramel px-4 py-1.5 rounded-full bg-beige/60 border border-gold/30 inline-block">
-            The Megham Philosophy
+          <span className="text-xs font-semibold uppercase tracking-widest text-caramel px-4 py-1.5 rounded-full bg-beige/60 border border-gold/30 inline-flex items-center gap-1">
+            <span>The</span>
+            <BrandLogo variant="dark" inline />
+            <span>Philosophy</span>
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-espresso leading-tight">
             More Than A Restaurant — <br />
             <span className="font-italic italic font-normal text-caramel">
-              A Triad of Food, Bakery & Joy
+              A Triad of Food, Bakery &amp; Joy
             </span>
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
           <p className="text-sm sm:text-base text-chocolate/80 leading-relaxed font-light">
-            Founded with a passion for elevated hospitality, Megham combines the intimacy of a fine dining rooftop, the sweet mastery of an artisan bakery, and the celebratory spirit of life’s greatest milestones.
+            Founded with a passion for elevated hospitality, <BrandLogo variant="dark" inline /> combines the intimacy of a fine dining rooftop, the sweet mastery of an artisan bakery, and the celebratory spirit of life’s greatest milestones.
           </p>
         </div>
 
